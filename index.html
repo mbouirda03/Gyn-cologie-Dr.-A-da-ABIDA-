@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabinet de Gynécologie & Obstétrique – Dr. Aïda ABIDA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <style>
+        :root {
+            --white: #ffffff;
+            --light-pink: #f9f0f5;
+            --soft-pink: #f5e6ea;
+            --rose-pastel: #e8c4d0;
+            --beige: #f7f3ee;
+            --light-blue: #e8f4f8;
+            --dark-gray: #4a4a4a;
+            --text-color: #333333;
+            --accent-color: #d8a7b8;
+            --accent-blue: #6aa6c4;
+            --shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            --border-radius: 16px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            color: var(--dark-gray);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            box-shadow: var(--shadow);
+        }
+
+        .btn:hover {
+            background-color: #c58da3;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-secondary {
+            background-color: var(--accent-blue);
+        }
+
+        .btn-secondary:hover {
+            background-color: #5a94af;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            z-index: 1000;
+            padding: 15px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0;
+            color: var(--accent-color);
+        }
+
+        .logo span {
+            font-size: 0.9rem;
+            color: var(--dark-gray);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        nav ul li a.active {
+            color: var(--accent-color);
+        }
+
+        nav ul li a.active:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--accent-color);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 150px;
+            padding-bottom: 100px;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-color: var(--light-pink);
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero h1 {
+            margin-bottom: 20px;
+            color: var(--dark-gray);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--dark-gray);
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: var(--beige);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            padding: 35px 25px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .service-icon {
+            font-size: 2.8rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        /* About Section */
+        .about-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            align-items: center;
+        }
+
+        .doctor-img {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 450px;
+            background-color: var(--soft-pink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-size: 2rem;
+        }
+
+        .doctor-img i {
+            opacity: 0.7;
+        }
+
+        /* Values Section */
+        .values-section {
+            background-color: var(--light-blue);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            color: var(--accent-blue);
+            margin-bottom: 20px;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            height: 250px;
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            max-width: 100%;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background-color: var(--soft-pink);
+        }
+
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+            margin: 20px;
+        }
+
+        .testimonial-content {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        /* Contact */
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-form {
+            background-color: var(--white);
+            padding: 35px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid var(--soft-pink);
+            border-radius: 8px;
+            font-family: 'Open Sans', sans-serif;
+            transition: var(--transition);
+            background-color: #fdfdfd;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 2px rgba(216, 167, 184, 0.1);
+        }
+
+        /* Phone Numbers Display */
+        .phone-numbers {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .phone-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .phone-label {
+            font-weight: 600;
+            color: var(--accent-color);
+            min-width: 120px;
+        }
+
+        .phone-number {
+            font-weight: 500;
+        }
+
+        /* Appointment Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(3px);
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--dark-gray);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-gray);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo h2 {
+            color: white;
+        }
+
+        .footer-logo h2:after {
+            background-color: var(--accent-color);
+        }
+
+        .footer-links h3,
+        .footer-hours h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--accent-color);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.1);
+        }
+
+        /* Opening Hours */
+        .opening-hours {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            margin-top: 30px;
+        }
+
+        .opening-hours h3 {
+            color: var(--accent-color);
+        }
+
+        .hours-list {
+            list-style: none;
+        }
+
+        .hours-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--beige);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.3rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: center;
+                padding-top: 40px;
+                transition: var(--transition);
+                backdrop-filter: blur(10px);
+            }
+            
+            nav ul.active {
+                left: 0;
+            }
+            
+            nav ul li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            .hero-btns .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 60px 0;
+            }
+            
+            .hero {
+                padding-top: 120px;
+                padding-bottom: 80px;
+            }
+            
+            .service-card {
+                padding: 25px 20px;
+            }
+            
+            .phone-numbers {
+                flex-direction: column;
+            }
+            
+            .phone-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            
+            .phone-label {
+                min-width: auto;
+            }
+            
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Dr. Aïda ABIDA</h1>
+                <span>Gynécologie & Obstétrique</span>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#apropos" class="nav-link">À Propos</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#rdv" class="btn book-appointment-btn">Prendre RDV</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Appointment Modal -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2>Prendre un Rendez-vous</h2>
+            <form id="appointmentForm">
+                <div class="form-group">
+                    <label for="name">Nom Complet</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Numéro de Téléphone</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Motif de Consultation</label>
+                    <select id="service" required>
+                        <option value="">Sélectionner un motif</option>
+                        <option value="consultation">Consultation gynécologique</option>
+                        <option value="grossesse">Suivi de grossesse</option>
+                        <option value="echographie">Échographie</option>
+                        <option value="contraception">Contraception</option>
+                        <option value="fertilite">Fertilité</option>
+                        <option value="postpartum">Suivi post-partum</option>
+                        <option value="urgence">Urgence gynécologique</option>
+                        <option value="depistage">Dépistage & prévention</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date Souhaitée</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Informations supplémentaires</label>
+                    <textarea id="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Confirmer la Demande</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Cabinet de Gynécologie & Obstétrique</h1>
+                <p>Bienvenue dans un espace dédié à votre santé féminine, où écoute, confidentialité et expertise médicale se conjuguent pour votre bien-être.</p>
+                <div class="hero-btns">
+                    <a href="#rdv" class="btn book-appointment-btn">Prendre Rendez-vous</a>
+                    <a href="https://wa.me/212777111001?text=Bonjour%20Dr.%20ABIDA,%20je%20souhaiterais%20prendre%20un%20rendez-vous%20pour%20une%20consultation%20gynécologique." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Nous Contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos">
+        <div class="container">
+            <div class="section-title">
+                <h2>À Propos du Docteur</h2>
+            </div>
+            <div class="about-container">
+                <div>
+                    <h3>Dr. Aïda ABIDA</h3>
+                    <p>Gynécologue-Obstétricienne diplômée avec plus de 15 ans d'expérience, le Dr. Aïda ABIDA consacre sa pratique à l'accompagnement des femmes à toutes les étapes de leur vie.</p>
+                    <p>Formée dans les meilleurs centres hospitaliers universitaires, elle combine expertise médicale rigoureuse et approche humaine attentive à chaque patiente.</p>
+                    <p>Sa philosophie : créer un espace de confiance où chaque femme se sent écoutée, respectée et pleinement informée sur sa santé gynécologique et obstétricale.</p>
+                    <div class="opening-hours">
+                        <h3>Diplômes & Certifications</h3>
+                        <ul class="hours-list">
+                            <li>Doctorat en Médecine - Spécialité Gynécologie-Obstétrique</li>
+                            <li>DIU Échographie Gynécologique et Obstétricale</li>
+                            <li>Certificat en Fertilité et Procréation Médicalement Assistée</li>
+                            <li>Membre de la Société Marocaine de Gynécologie-Obstétrique</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="doctor-img">
+                    <i class="fas fa-user-md"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Services</h2>
+                <p>Des soins complets pour votre santé féminine</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Consultation Gynécologique</h3>
+                    <p>Bilan de santé féminin, dépistage, conseils et suivi personnalisé pour tous les âges de la vie.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Suivi de Grossesse</h3>
+                    <p>Accompagnement personnalisé tout au long de votre grossesse, avec surveillance régulière.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h3>Échographie</h3>
+                    <p>Échographies obstétricales et gynécologiques avec matériel haute définition pour un diagnostic précis.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3>Contraception</h3>
+                    <p>Conseil et prescription adaptée à votre profil et à vos besoins, avec suivi personnalisé.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Fertilité</h3>
+                    <p>Bilan et prise en charge de l'infertilité, exploration et orientations thérapeutiques adaptées.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Suivi Post-Partum</h3>
+                    <p>Consultations après l'accouchement pour votre récupération et le suivi de votre bébé.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3>Urgences Gynécologiques</h3>
+                    <p>Prise en charge rapide des urgences : douleurs, saignements, infections et complications.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Dépistage & Prévention</h3>
+                    <p>Dépistage des cancers gynécologiques, vaccinations HPV et conseils de prévention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Philosophie</h2>
+                <p>Les valeurs qui guident notre pratique</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-ear-listen"></i>
+                    </div>
+                    <h3>Écoute Active</h3>
+                    <p>Chaque consultation commence par une écoute attentive de vos préoccupations et besoins.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Confidentialité</h3>
+                    <p>Votre intimité et vos informations personnelles sont protégées avec la plus grande discrétion.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Confort & Bien-être</h3>
+                    <p>Un environnement calme et apaisant pour des consultations sereines et respectueuses.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Expertise Médicale</h3>
+                    <p>Des soins basés sur les dernières recommandations scientifiques et techniques médicales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Cabinet</h2>
+                <p>Un environnement calme et rassurant</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Salle d'attente élégante">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Bureau médical moderne">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Équipement d'échographie">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1629909619183-5d4b16c9a4dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Salle d'examen confortable">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586773860418-dc22f8b874bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Décoration apaisante">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Accueil chaleureux">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Témoignages</h2>
+                <p>Ce que nos patientes disent</p>
+            </div>
+            <div class="testimonial-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class="testimonial swiper-slide">
+                        <div class="testimonial-content">
+                            <p>"Le Dr. ABIDA m'a accompagnée pendant toute ma grossesse avec une bienveillance exceptionnelle. Je me suis sentie écoutée et en confiance à chaque consultation."</p>
+                        </div>
+                        <div class="testimonial-author">- Samira R.</div>
+                    </div>
+                    <div class="testimonial swiper-slide">
+                        <div class="testimonial-content">
+                            <p>"Une écoute rare et une expertise remarquable. Le cabinet est magnifique, calme et rassurant. Je recommande vivement le Dr. ABIDA à toutes les femmes."</p>
+                        </div>
+                        <div class="testimonial-author">- Fatima Z.</div>
+                    </div>
+                    <div class="testimonial swiper-slide">
+                        <div class="testimonial-content">
+                            <p>"Après plusieurs consultations infructueuses ailleurs, le Dr. ABIDA a su identifier mon problème de fertilité et m'accompagner vers une solution adaptée. Merci pour tout."</p>
+                        </div>
+                        <div class="testimonial-author">- Leila M.</div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact & Rendez-vous</h2>
+                <p>Nous sommes à votre écoute</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>1er étage, 68 Rue Jeddah<br>Tabriquet 11000, Salé, Maroc</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <div class="phone-numbers">
+                                <div class="phone-item">
+                                    <span class="phone-label">📞 Fixe :</span>
+                                    <span class="phone-number">05378-56975</span>
+                                </div>
+                                <div class="phone-item">
+                                    <span class="phone-label">📱 WhatsApp :</span>
+                                    <span class="phone-number">0777-111-001</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Horaires d'Ouverture</h3>
+                            <p>Lundi – Samedi : 09:00–17:00</p>
+                            <p>Dimanche : Fermé</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map"></i>
+                        </div>
+                        <div>
+                            <h3>Localisation</h3>
+                            <div style="height: 200px; background-color: var(--soft-pink); border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center;">
+                                <p style="text-align: center; padding: 20px;">📍 Carte Google Maps<br>Salé, Tabriquet, Rue Jeddah</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="opening-hours">
+                        <h3>Prendre Rendez-vous</h3>
+                        <p>Pour un rendez-vous, vous pouvez :</p>
+                        <ul style="list-style: none; margin-top: 10px;">
+                            <li style="margin-bottom: 8px;">• Appeler le <strong>05378-56975</strong> (fixe)</li>
+                            <li style="margin-bottom: 8px;">• Envoyer un message WhatsApp au <strong>0777-111-001</strong></li>
+                            <li>• Utiliser notre formulaire de contact</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Formulaire de Contact</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contact-name">Nom Complet</label>
+                            <input type="text" id="contact-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-phone">Numéro de Téléphone</label>
+                            <input type="tel" id="contact-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Adresse Email</label>
+                            <input type="email" id="contact-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Sujet</label>
+                            <select id="contact-subject" required>
+                                <option value="">Sélectionner un sujet</option>
+                                <option value="rendezvous">Demande de rendez-vous</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="urgence">Urgence gynécologique</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Envoyer le Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <h2>Dr. Aïda ABIDA</h2>
+                    <p>Cabinet de Gynécologie & Obstétrique<br>Votre santé féminine en confiance</p>
+                    <div style="margin-top: 15px;">
+                        <p style="margin-bottom: 5px;"><i class="fas fa-phone-alt"></i> Fixe : 05378-56975</p>
+                        <p><i class="fab fa-whatsapp"></i> WhatsApp : 0777-111-001</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À Propos</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h3>Horaires</h3>
+                    <p>Lundi – Samedi : 09:00–17:00</p>
+                    <p>Dimanche : Fermé</p>
+                    <p>Urgences : Par téléphone</p>
+                    <div style="margin-top: 20px;">
+                        <a href="https://wa.me/212777111001?text=Bonjour%20Dr.%20ABIDA,%20je%20souhaiterais%20prendre%20un%20rendez-vous%20pour%20une%20consultation%20gynécologique." class="btn btn-whatsapp" style="padding: 10px 15px; font-size: 0.9rem;" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Cabinet de Gynécologie & Obstétrique – Dr. Aïda ABIDA. Tous droits réservés.</p>
+                <p style="margin-top: 10px;"><a href="#mentions" style="color: #aaa; text-decoration: none;">Mentions légales</a> | <a href="#confidentialite" style="color: #aaa; text-decoration: none;">Confidentialité</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/212777111001?text=Bonjour%20Dr.%20ABIDA,%20je%20souhaiterais%20prendre%20un%20rendez-vous%20pour%20une%20consultation%20gynécologique." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+        // Wait for DOM to load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.getElementById('navMenu');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    this.innerHTML = navMenu.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+            
+            // Navigation active state
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            // Set active on click
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Close mobile menu on mobile
+                    if (window.innerWidth <= 992 && navMenu) {
+                        navMenu.classList.remove('active');
+                        if (mobileMenuBtn) {
+                            mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                        }
+                    }
+                });
+            });
+            
+            // Modal functionality
+            const appointmentModal = document.getElementById('appointmentModal');
+            const modalClose = document.getElementById('modalClose');
+            const bookAppointmentBtns = document.querySelectorAll('.book-appointment-btn');
+            
+            // Open modal
+            if (bookAppointmentBtns.length > 0) {
+                bookAppointmentBtns.forEach(btn => {
+                    btn.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        if (appointmentModal) {
+                            appointmentModal.style.display = 'flex';
+                            // Set min date to today
+                            const today = new Date().toISOString().split('T')[0];
+                            document.getElementById('date').setAttribute('min', today);
+                        }
+                    });
+                });
+            }
+            
+            // Close modal
+            if (modalClose && appointmentModal) {
+                modalClose.addEventListener('click', function() {
+                    appointmentModal.style.display = 'none';
+                });
+                
+                window.addEventListener('click', function(e) {
+                    if (e.target === appointmentModal) {
+                        appointmentModal.style.display = 'none';
+                    }
+                });
+            }
+            
+            // Appointment form submission
+            const appointmentForm = document.getElementById('appointmentForm');
+            if (appointmentForm) {
+                appointmentForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('name').value;
+                    const phone = document.getElementById('phone').value;
+                    const serviceSelect = document.getElementById('service');
+                    const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text;
+                    
+                    if (name && phone && serviceSelect.value) {
+                        alert('Merci ' + name + '! Votre demande de rendez-vous pour ' + serviceText + ' a été reçue. Nous vous contacterons au ' + phone + ' pour confirmation dans les 24h.');
+                        this.reset();
+                        if (appointmentModal) {
+                            appointmentModal.style.display = 'none';
+                        }
+                    }
+                });
+            }
+            
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('contact-name').value;
+                    
+                    alert('Merci ' + name + '! Votre message a été envoyé. Nous vous répondrons dans les plus brefs délais.');
+                    
+                    this.reset();
+                });
+            }
+            
+            // Testimonials slider
+            if (typeof Swiper !== 'undefined') {
+                const testimonialSlider = document.querySelector('.testimonial-slider');
+                if (testimonialSlider) {
+                    new Swiper('.testimonial-slider', {
+                        loop: true,
+                        pagination: {
+                            el: '.swiper-pagination',
+                            clickable: true,
+                        },
+                        autoplay: {
+                            delay: 5000,
+                            disableOnInteraction: false,
+                        },
+                    });
+                }
+            }
+            
+            // Smooth scrolling
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#' || href === '') return;
+                    
+                    const targetElement = document.querySelector(href);
+                    if (targetElement) {
+                        e.preventDefault();
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
